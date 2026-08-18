@@ -2,6 +2,8 @@
 
 A clean, bright, and flat 2-Player Tic-Tac-Toe web application built with a modern light color palette and real-time score tracking.
 
+🔗 **Live Demo**: [https://tic-tac-toe-ecru-seven-48.vercel.app/](https://tic-tac-toe-ecru-seven-48.vercel.app/)
+
 ## Tech Stack
 
 - **HTML5** – Semantic layout and accessible 3x3 game board.
