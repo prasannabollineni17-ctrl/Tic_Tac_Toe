@@ -1,16 +1,17 @@
 # Tic_Tac_Toe
 
-A modern and responsive Tic-Tac-Toe web application supporting both 2-Player matches and Multiplayer tournament gameplay with real-time score tracking and leaderboards.
+A clean, modern, and responsive 2-Player Tic-Tac-Toe web application featuring a fresh green environment theme and real-time score tracking.
 
 ## Tech Stack
 
-- **HTML5** – Semantic markup and game board layout.
-- **CSS3** – Responsive design, clean dark theme, and interactive animations.
-- **JavaScript (Vanilla)** – Game logic, score management, and multiplayer leaderboard tracking.
+- **HTML5** – Semantic structure and game board layout.
+- **CSS3** – Responsive green environment theme, smooth animations, and interactive styling.
+- **JavaScript (Vanilla)** – 2-player turn logic, win/draw detection, match history, and persistent score tracking.
 
 ## What is the App About?
 
-This app is an interactive Tic-Tac-Toe game designed for both 1v1 play and groups:
-- **2-Player Mode**: Play classic pass-and-play matches with customizable player names and instant score tracking.
-- **Multiplayer Mode (3+ Players)**: Add multiple friends to create a roster, play round-robin matches, and track wins, losses, ties, and points on a live leaderboard.
-- **Score & History Tracking**: Automatically records scores, match outcomes, and history with local persistence.
+This app is a pass-and-play Tic-Tac-Toe game designed for 2 players:
+- **2-Player Pass & Play**: Customizable player names (Player 1 & Player 2) with active turn indicator cards.
+- **Real-Time Scoreboard**: Tracks Player 1 Wins, Player 2 Wins, and Ties with `localStorage` persistence.
+- **Game Controls**: Includes options for Next Round, Clear Board, and Reset Scores.
+- **Match History**: Keeps a record of recent rounds and outcomes.
